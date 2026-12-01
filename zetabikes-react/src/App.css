@@ -1,0 +1,1103 @@
+/* Estilos de ZetaBikes: los mismos de CSS/estilo.css de la Evaluación Parcial 1,
+   adaptados para convivir con Bootstrap (que ahora se encarga de la grilla responsiva).
+   Colores: fondo #1f1f1f, superficies #333333, acento rojo #ff1505. */
+
+/* Base */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1f1f1f;
+  color: #e8e8e8;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Oswald", Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: #ff1505;
+}
+
+a:hover {
+  color: #ff5a4d;
+}
+
+/* Palabra en rojo dentro de un título */
+.acento {
+  color: #ff1505;
+}
+
+/* Encabezado: Navbar de Bootstrap con los colores del taller */
+
+.barra_principal.bg-dark {
+  background-color: #262626 !important;
+}
+
+#logo_tienda img {
+  height: 70px;
+  display: block;
+}
+
+.barra_principal .nav-link {
+  white-space: nowrap;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.03em;
+  border-bottom: 2px solid transparent;
+}
+
+.barra_principal .nav-link:hover {
+  color: #ff1505;
+  border-bottom-color: #ff1505;
+}
+
+#link_carrito {
+  display: inline-block;
+  white-space: nowrap;
+  color: white;
+  text-decoration: none;
+  background-color: #1f1f1f;
+  padding: 8px 14px;
+  border-radius: 4px;
+  margin: 8px 0;
+}
+
+#link_carrito:hover {
+  background-color: #ff1505;
+}
+
+/* Portada (hero) */
+
+#seccion_hero {
+  background-color: #333333;
+  padding: 40px 0;
+}
+
+#seccion_hero h1 {
+  margin-top: 0;
+  font-size: 3em;
+}
+
+.subtitulo_hero {
+  color: #ff1505;
+  text-transform: uppercase;
+  font-size: 1.1em;
+  margin: 5px 0 15px 0;
+}
+
+.imagen_hero,
+.imagen_servicio {
+  max-width: 100%;
+  max-height: 220px;
+}
+
+/* Etiqueta con punto rojo, ej: "Taller y tienda • La Florida" */
+.insignia_hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1f1f1f;
+  color: #e8e8e8;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 15px;
+}
+
+.insignia_hero .punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #ff1505;
+}
+
+/* Etiqueta con línea roja sobre un título de sección */
+.antetitulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff1505;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 0.05em;
+  margin-bottom: 5px;
+}
+
+.antetitulo .linea {
+  width: 30px;
+  height: 3px;
+  background-color: #ff1505;
+}
+
+/* Títulos */
+
+.titulo_seccion {
+  text-align: center;
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.titulo_pagina {
+  margin-top: 0;
+}
+
+.encabezado_pagina {
+  padding: 30px 0 10px 0;
+}
+
+/* Franja de valores (por qué elegirnos) */
+
+.tarjeta_valores {
+  background-color: #ff1505;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.encabezado_valores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.tarjeta_valores .antetitulo,
+.tarjeta_valores .antetitulo .linea {
+  color: white;
+}
+
+.tarjeta_valores .antetitulo .linea {
+  background-color: white;
+}
+
+.titulo_valores {
+  color: white;
+  margin: 0;
+}
+
+.tarjeta_valores .encabezado_valores p {
+  color: white;
+  max-width: 350px;
+  margin: 0;
+}
+
+.valor_item {
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.valor_item .valor_icono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background-color: #1f1f1f;
+  border-radius: 6px;
+  font-size: 1.3em;
+  margin-bottom: 10px;
+}
+
+.valor_item h3 {
+  color: white;
+  margin: 0 0 6px 0;
+  font-size: 1.05em;
+}
+
+.valor_item p {
+  color: white;
+  margin: 0;
+  font-size: 0.9em;
+}
+
+/* Botones (sirven para los Button de Bootstrap y para los enlaces BotonEnlace) */
+
+.boton,
+.btn.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ff1505;
+  color: white;
+  padding: 12px 24px;
+  border: 1px solid #ff1505;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: "Oswald", Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.95em;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.boton:hover,
+.btn.boton:hover,
+.btn.boton:active,
+.btn.boton:focus-visible {
+  background-color: #d90e00;
+  border-color: #d90e00;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Botón secundario: solo el contorno, se rellena al pasar el mouse */
+.boton_secundario,
+.btn.boton_secundario {
+  background-color: transparent;
+  color: #ff1505;
+}
+
+.boton_secundario:hover,
+.btn.boton_secundario:hover {
+  background-color: #ff1505;
+  border-color: #ff1505;
+  color: white;
+}
+
+/* Cajas de imagen */
+
+.placeholder_imagen {
+  background-color: #262626;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* La foto se ajusta a la caja sin deformarse */
+.placeholder_imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+/* Tarjeta de producto */
+
+.tarjeta_producto {
+  position: relative;
+  height: 100%;
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta_producto .placeholder_imagen {
+  aspect-ratio: 4 / 3;
+  margin-bottom: 10px;
+}
+
+/* La foto crece un poco al pasar el mouse por la tarjeta */
+.tarjeta_producto:hover .placeholder_imagen img {
+  transform: scale(1.08);
+}
+
+.tarjeta_producto h3 {
+  margin: 5px 0;
+  font-size: 1em;
+}
+
+.tarjeta_producto a {
+  text-decoration: none;
+  color: #e8e8e8;
+}
+
+.precio_producto {
+  font-weight: bold;
+  color: #ff1505;
+  margin: 5px 0 10px 0;
+}
+
+.tarjeta_producto .boton {
+  margin-top: auto;
+  justify-content: center;
+}
+
+/* Etiqueta de categoría sobre la foto del producto */
+.insignia_categoria {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #1f1f1f;
+  color: #e8e8e8;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.7em;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Franja de servicio técnico */
+
+.franja_servicio {
+  background-color: #262626;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.lista_check {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.lista_check li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  font-size: 0.9em;
+}
+
+.lista_check li::before {
+  content: "✓";
+  color: #ff1505;
+  font-weight: bold;
+}
+
+/* Barra de filtros y orden del catálogo */
+
+.barra_herramientas {
+  background-color: #333333;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.fila_filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.boton_filtro {
+  background-color: #262626;
+  color: #aaaaaa;
+  border: 1px solid #4d4d4d;
+  border-radius: 4px;
+  padding: 8px 14px;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 0.03em;
+}
+
+.boton_filtro.activo {
+  background-color: #ff1505;
+  color: white;
+  border-color: #ff1505;
+}
+
+.resultado_filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: #aaaaaa;
+  font-size: 0.9em;
+}
+
+.resultado_filtro strong {
+  color: #e8e8e8;
+}
+
+/* Campos de formulario de Bootstrap con la paleta oscura */
+
+.form-control,
+.form-select,
+.form-control:focus,
+.form-select:focus {
+  background-color: #1f1f1f;
+  color: #e8e8e8;
+  border: 1px solid #4d4d4d;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #ff1505;
+  box-shadow: none;
+}
+
+.form-control::placeholder {
+  color: #888888;
+}
+
+.orden_productos {
+  width: auto;
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+/* Beneficios */
+
+.beneficio_item {
+  height: 100%;
+  display: flex;
+  gap: 12px;
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.beneficio_item .beneficio_icono {
+  font-size: 1.5em;
+}
+
+.beneficio_item h4 {
+  margin: 0 0 4px 0;
+  font-size: 0.95em;
+}
+
+.beneficio_item p {
+  margin: 0;
+  font-size: 0.85em;
+  color: #aaaaaa;
+}
+
+/* Detalle de producto */
+
+.migas_pan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: #aaaaaa;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  padding-top: 15px;
+}
+
+.migas_pan a {
+  color: #aaaaaa;
+  text-decoration: none;
+}
+
+.migas_pan a:hover {
+  color: #ff1505;
+}
+
+.migas_pan .separador {
+  color: #4d4d4d;
+}
+
+.imagen_detalle {
+  height: 360px;
+}
+
+.info_producto {
+  height: 100%;
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.info_producto .precio_producto {
+  font-size: 1.4em;
+}
+
+.selector_cantidad {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.selector_cantidad .valor_cantidad {
+  width: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.selector_cantidad button,
+.control_cantidad button {
+  width: 28px;
+  height: 28px;
+  color: #e8e8e8;
+  border: 1px solid #4d4d4d;
+  background-color: #1f1f1f;
+}
+
+.selector_cantidad button:disabled {
+  opacity: 0.4;
+}
+
+.etiqueta_cantidad {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* Banda que invita a contactar al taller */
+.banda_taller_cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background-color: #262626;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 20px 0 30px 0;
+}
+
+.banda_taller_cta h3 {
+  margin: 0 0 4px 0;
+}
+
+.banda_taller_cta p {
+  margin: 0;
+  color: #aaaaaa;
+}
+
+/* Registro y contacto */
+
+.tarjeta_registro {
+  max-width: 900px;
+  margin: 10px auto 30px auto;
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.panel_registro_info,
+.panel_info_lateral {
+  background-color: #262626;
+  padding: 30px;
+}
+
+.panel_registro_info p,
+.panel_info_lateral p {
+  color: #aaaaaa;
+}
+
+.panel_registro_form {
+  padding: 30px;
+}
+
+.panel_contacto_form {
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.panel_info_lateral {
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+}
+
+.nota_certificacion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85em;
+  color: #e8e8e8;
+}
+
+.panel_registro_info .nota_certificacion {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #4d4d4d;
+}
+
+/* Mensajes */
+
+.mensaje_error {
+  color: #ff6b6b;
+  font-size: 0.85em;
+  margin: 4px 0 0 0;
+}
+
+.mensaje_exito {
+  color: #8fd99f;
+  font-weight: bold;
+  background-color: #1f3d22;
+  border: 1px solid #3a7a42;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 15px;
+}
+
+.mensaje_cupon_ok {
+  color: #8fd99f;
+  margin: 8px 0 0 0;
+}
+
+.mensaje_cupon_error {
+  color: #ff6b6b;
+  margin: 8px 0 0 0;
+}
+
+/* Carrito */
+
+.tarjeta_carrito {
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#tabla_carrito {
+  margin: 0;
+}
+
+#tabla_carrito th,
+#tabla_carrito td {
+  background-color: #333333;
+  color: #e8e8e8;
+  border-color: #4d4d4d;
+  vertical-align: middle;
+}
+
+#tabla_carrito .miniatura {
+  width: 60px;
+  height: 60px;
+}
+
+#tabla_carrito button {
+  background-color: #1f1f1f;
+  color: #e8e8e8;
+  border: 1px solid #4d4d4d;
+  border-radius: 4px;
+}
+
+.barra_carrito {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background-color: #262626;
+}
+
+.enlace_seguir {
+  color: #e8e8e8;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.03em;
+}
+
+.enlace_seguir:hover {
+  color: #ff1505;
+}
+
+.boton_vaciar {
+  background: none;
+  border: none;
+  color: #aaaaaa;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 0.03em;
+}
+
+.boton_vaciar:hover {
+  color: #ff6b6b;
+}
+
+#resumen_carrito {
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.total_carrito {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #ff1505;
+}
+
+/* Blog */
+
+.tarjeta_blog {
+  height: 100%;
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.tarjeta_blog .placeholder_imagen {
+  height: 180px;
+  margin-bottom: 10px;
+}
+
+/* En el blog la foto llena toda la caja, recortando lo que sobra */
+.tarjeta_blog .placeholder_imagen img {
+  object-fit: cover;
+}
+
+.tarjeta_blog:hover .placeholder_imagen img {
+  transform: scale(1.08);
+}
+
+.detalle_blog {
+  max-width: 700px;
+  margin: 10px auto 30px auto;
+  background-color: #333333;
+  padding: 25px;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+}
+
+.imagen_articulo {
+  height: 260px;
+  margin-bottom: 15px;
+}
+
+.imagen_articulo img {
+  object-fit: cover;
+}
+
+/* Nosotros */
+
+#seccion_nosotros {
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+/* Footer */
+
+footer {
+  background-color: #333333;
+  color: white;
+  padding: 40px 0 20px 0;
+  margin-top: 30px;
+}
+
+footer a {
+  color: white;
+}
+
+footer h3 {
+  font-size: 1em;
+  margin: 0 0 10px 0;
+}
+
+.marca_footer {
+  font-family: "Oswald", Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  font-size: 1.3em;
+  margin: 0 0 8px 0;
+}
+
+.nav_footer {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.nav_footer li {
+  flex: 1 1 40%;
+}
+
+.nav_footer a {
+  color: #e8e8e8;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.85em;
+}
+
+.pie_footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #4d4d4d;
+  font-size: 0.85em;
+  color: #aaaaaa;
+}
+
+.pie_footer p {
+  margin: 0;
+}
+
+.icono_instagram {
+  height: 16px;
+  vertical-align: middle;
+}
+
+/* Aviso de "producto añadido", abajo a la derecha (Alert de Bootstrap) */
+
+.alert.aviso_carrito {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1050;
+  max-width: calc(100% - 40px);
+  background-color: #333333;
+  border: 1px solid #4d4d4d;
+  border-left: 4px solid #ff1505;
+  color: #e8e8e8;
+}
+
+.aviso_carrito strong {
+  display: block;
+  color: white;
+}
+
+.aviso_carrito .btn-close {
+  filter: invert(1);
+}
+
+/* ===================== Evaluación Parcial 3 ===================== */
+
+/* Sesión en el encabezado */
+
+.zona_usuario {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.saludo_usuario {
+  color: white;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.saludo_usuario small {
+  display: block;
+}
+
+.saludo_usuario small {
+  color: #bbbbbb;
+}
+
+.enlace_sesion,
+.boton_salir {
+  color: white;
+  background: none;
+  border: 1px solid #555555;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.enlace_sesion:hover,
+.boton_salir:hover {
+  border-color: #ff1505;
+  color: white;
+}
+
+.aviso_sesion {
+  border-radius: 0;
+  text-align: center;
+}
+
+/* Login, carga y avisos de acceso */
+
+.tarjeta_login,
+.tarjeta_formulario_panel {
+  background-color: #2a2a2a;
+  border: 1px solid #3d3d3d;
+  border-radius: 6px;
+  padding: 24px;
+}
+
+.tarjeta_formulario_panel {
+  margin-bottom: 24px;
+}
+
+.tarjeta_formulario_panel h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.texto_cargando {
+  color: #666666;
+  font-style: italic;
+}
+
+.aviso_acceso {
+  text-align: center;
+}
+
+.stock_producto {
+  font-weight: bold;
+}
+
+/* Panel de administración */
+
+.menu_panel {
+  display: flex;
+  flex-direction: column;
+  background-color: #1f1f1f;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.titulo_menu_panel {
+  color: #ff1505;
+  font-family: "Oswald", Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  padding: 6px 10px 12px;
+}
+
+.menu_panel a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.menu_panel a:hover,
+.menu_panel a.activo {
+  background-color: #ff1505;
+}
+
+.tarjeta_dato {
+  display: block;
+  background-color: white;
+  border: 1px solid #e2e2e2;
+  border-left: 4px solid #ff1505;
+  border-radius: 6px;
+  padding: 16px;
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+.tarjeta_dato span {
+  display: block;
+  color: #666666;
+  font-size: 14px;
+}
+
+.tarjeta_dato strong {
+  font-size: 26px;
+}
+
+.tabla_panel {
+  background-color: white;
+}
+
+.acciones_tabla {
+  white-space: nowrap;
+}
+
+.acciones_tabla a,
+.acciones_tabla button,
+.acciones_tabla span {
+  margin-right: 10px;
+}
+
+.acciones_tabla button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+.acciones_tabla .texto_peligro {
+  color: #c40000;
+}
+
+.stock_bajo {
+  color: #c40000;
+  font-weight: bold;
+}
+
+.filtro_estado {
+  max-width: 260px;
+}
+
+.fila_formulario_categoria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fila_formulario_categoria .form-control {
+  max-width: 320px;
+}
+
+.datos_detalle dt {
+  color: #aaaaaa;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+.datos_detalle dd {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+/* Órdenes (Mis compras y panel) */
+
+.tarjeta_orden {
+  background-color: #2a2a2a;
+  border: 1px solid #3d3d3d;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.cabecera_orden {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.cabecera_orden h3 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.totales_orden {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.cambio_estado {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 460px;
+}
+
+.cambio_estado .form-select {
+  flex: 1;
+}

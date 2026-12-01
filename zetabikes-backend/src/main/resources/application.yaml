@@ -1,0 +1,41 @@
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: zetabikes-backend
+
+  # MySQL de XAMPP: usuario root sin contraseña. La base "zetabikes" se crea sola si no existe.
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:zetabikes}?createDatabaseIfNotExist=true&serverTimezone=America/Santiago
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    show-sql: ${SHOW_SQL:false}
+    properties:
+      hibernate:
+        format_sql: true
+
+# Clave con la que se firman los tokens (mínimo 32 caracteres) y su duración.
+# En un servidor real se entrega con la variable de entorno JWT_SECRETO y nunca se sube a GitHub.
+jwt:
+  secreto: ${JWT_SECRETO:clave-de-desarrollo-zetabikes-cambiar-en-produccion-2026}
+  minutos: ${JWT_MINUTOS:60}
+
+# Direcciones desde las que el frontend puede llamar a la API (CORS)
+frontend:
+  url: ${FRONTEND_URL:http://localhost:3000}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    org.springframework.web: INFO
